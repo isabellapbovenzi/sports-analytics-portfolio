@@ -20,7 +20,7 @@ About AI use. I used Claude as a coding and drafting assistant. Each folder's RE
 ## Selected Showcased Items
 
 ### Item 1: Did the Cardinals' 2024 record overstate the team?
-01-mlb-record-vs-expectation
+01-mlb-record-vs-expectations
 
 Question: Should an ownership group plan next season around an 83-win record, or around what the team's scoring says about its quality?
 Method: A Pythagorean expectation model fitted to 270 team-seasons, tests of whether overperformance carries into the next season, and a regression forecast with a prediction interval.
