@@ -1,5 +1,5 @@
 # Sports Analytics Portfolio 
-Five decision-focused analyses in Python, built from work in DATA 6550, Sports Analytics. 
+Five decision-focused analyses in Python, built from work in DATA 6560, Sports Analytics. 
 
 ## Individual 
 Isabella Bovenzi
