@@ -1,0 +1,176 @@
+# EPL 2018-19 season, remaining fixtures after freeze date 2019-01-02
+# Source: footballcsv/england repository (Premier League public archive)
+# Remaining fixtures: 171 of 380 total
+# Final scores are intentionally not included — this is what the case asks you to simulate.
+date,home_team,away_team
+2019-01-03,Manchester City,Liverpool
+2019-01-12,West Ham United,Arsenal
+2019-01-12,Leicester City,Southampton
+2019-01-12,Burnley,Fulham
+2019-01-12,Cardiff City,Huddersfield Town
+2019-01-12,Crystal Palace,Watford
+2019-01-12,Brighton & Hove Albion,Liverpool
+2019-01-12,Chelsea,Newcastle United
+2019-01-13,Tottenham Hotspur,Manchester United
+2019-01-13,Everton,Bournemouth
+2019-01-14,Manchester City,Wolverhampton Wanderers
+2019-01-19,Bournemouth,West Ham United
+2019-01-19,Wolverhampton Wanderers,Leicester City
+2019-01-19,Liverpool,Crystal Palace
+2019-01-19,Newcastle United,Cardiff City
+2019-01-19,Manchester United,Brighton & Hove Albion
+2019-01-19,Southampton,Everton
+2019-01-19,Watford,Burnley
+2019-01-19,Arsenal,Chelsea
+2019-01-20,Fulham,Tottenham Hotspur
+2019-01-20,Huddersfield Town,Manchester City
+2019-01-29,Wolverhampton Wanderers,West Ham United
+2019-01-29,Fulham,Brighton & Hove Albion
+2019-01-29,Arsenal,Cardiff City
+2019-01-29,Huddersfield Town,Everton
+2019-01-29,Manchester United,Burnley
+2019-01-29,Newcastle United,Manchester City
+2019-01-30,Tottenham Hotspur,Watford
+2019-01-30,Liverpool,Leicester City
+2019-01-30,Southampton,Crystal Palace
+2019-01-30,Bournemouth,Chelsea
+2019-02-02,Tottenham Hotspur,Newcastle United
+2019-02-02,Chelsea,Huddersfield Town
+2019-02-02,Everton,Wolverhampton Wanderers
+2019-02-02,Burnley,Southampton
+2019-02-02,Crystal Palace,Fulham
+2019-02-02,Brighton & Hove Albion,Watford
+2019-02-02,Cardiff City,Bournemouth
+2019-02-03,Manchester City,Arsenal
+2019-02-03,Leicester City,Manchester United
+2019-02-04,West Ham United,Liverpool
+2019-02-06,Everton,Manchester City
+2019-02-09,Fulham,Manchester United
+2019-02-09,Liverpool,Bournemouth
+2019-02-09,Huddersfield Town,Arsenal
+2019-02-09,Southampton,Cardiff City
+2019-02-09,Crystal Palace,West Ham United
+2019-02-09,Watford,Everton
+2019-02-09,Brighton & Hove Albion,Burnley
+2019-02-10,Tottenham Hotspur,Leicester City
+2019-02-10,Manchester City,Chelsea
+2019-02-11,Wolverhampton Wanderers,Newcastle United
+2019-02-22,Cardiff City,Watford
+2019-02-22,West Ham United,Fulham
+2019-02-23,Burnley,Tottenham Hotspur
+2019-02-23,Newcastle United,Huddersfield Town
+2019-02-23,Bournemouth,Wolverhampton Wanderers
+2019-02-23,Leicester City,Crystal Palace
+2019-02-24,Arsenal,Southampton
+2019-02-24,Manchester United,Liverpool
+2019-02-26,Newcastle United,Burnley
+2019-02-26,Cardiff City,Everton
+2019-02-26,Leicester City,Brighton & Hove Albion
+2019-02-26,Huddersfield Town,Wolverhampton Wanderers
+2019-02-27,Arsenal,Bournemouth
+2019-02-27,Southampton,Fulham
+2019-02-27,Crystal Palace,Manchester United
+2019-02-27,Liverpool,Watford
+2019-02-27,Manchester City,West Ham United
+2019-02-27,Chelsea,Tottenham Hotspur
+2019-03-02,Manchester United,Southampton
+2019-03-02,West Ham United,Newcastle United
+2019-03-02,Bournemouth,Manchester City
+2019-03-02,Brighton & Hove Albion,Huddersfield Town
+2019-03-02,Tottenham Hotspur,Arsenal
+2019-03-02,Wolverhampton Wanderers,Cardiff City
+2019-03-02,Burnley,Crystal Palace
+2019-03-03,Fulham,Chelsea
+2019-03-03,Watford,Leicester City
+2019-03-03,Everton,Liverpool
+2019-03-09,Cardiff City,West Ham United
+2019-03-09,Manchester City,Watford
+2019-03-09,Huddersfield Town,Bournemouth
+2019-03-09,Southampton,Tottenham Hotspur
+2019-03-09,Newcastle United,Everton
+2019-03-09,Leicester City,Fulham
+2019-03-09,Crystal Palace,Brighton & Hove Albion
+2019-03-10,Liverpool,Burnley
+2019-03-10,Chelsea,Wolverhampton Wanderers
+2019-03-10,Arsenal,Manchester United
+2019-03-16,Burnley,Leicester City
+2019-03-16,West Ham United,Huddersfield Town
+2019-03-16,Bournemouth,Newcastle United
+2019-03-17,Everton,Chelsea
+2019-03-17,Fulham,Liverpool
+2019-03-30,Fulham,Manchester City
+2019-03-30,Manchester United,Watford
+2019-03-30,Leicester City,Bournemouth
+2019-03-30,Burnley,Wolverhampton Wanderers
+2019-03-30,Crystal Palace,Huddersfield Town
+2019-03-30,Brighton & Hove Albion,Southampton
+2019-03-30,West Ham United,Everton
+2019-03-31,Liverpool,Tottenham Hotspur
+2019-03-31,Cardiff City,Chelsea
+2019-04-01,Arsenal,Newcastle United
+2019-04-02,Watford,Fulham
+2019-04-02,Wolverhampton Wanderers,Manchester United
+2019-04-03,Chelsea,Brighton & Hove Albion
+2019-04-03,Tottenham Hotspur,Crystal Palace
+2019-04-03,Manchester City,Cardiff City
+2019-04-05,Southampton,Liverpool
+2019-04-06,Newcastle United,Crystal Palace
+2019-04-06,Huddersfield Town,Leicester City
+2019-04-06,Bournemouth,Burnley
+2019-04-07,Everton,Arsenal
+2019-04-08,Chelsea,West Ham United
+2019-04-12,Leicester City,Newcastle United
+2019-04-13,Manchester United,West Ham United
+2019-04-13,Brighton & Hove Albion,Bournemouth
+2019-04-13,Southampton,Wolverhampton Wanderers
+2019-04-13,Tottenham Hotspur,Huddersfield Town
+2019-04-13,Fulham,Everton
+2019-04-13,Burnley,Cardiff City
+2019-04-14,Crystal Palace,Manchester City
+2019-04-14,Liverpool,Chelsea
+2019-04-15,Watford,Arsenal
+2019-04-16,Brighton & Hove Albion,Cardiff City
+2019-04-20,Bournemouth,Fulham
+2019-04-20,Newcastle United,Southampton
+2019-04-20,West Ham United,Leicester City
+2019-04-20,Manchester City,Tottenham Hotspur
+2019-04-20,Wolverhampton Wanderers,Brighton & Hove Albion
+2019-04-20,Huddersfield Town,Watford
+2019-04-21,Everton,Manchester United
+2019-04-21,Arsenal,Crystal Palace
+2019-04-21,Cardiff City,Liverpool
+2019-04-22,Chelsea,Burnley
+2019-04-23,Watford,Southampton
+2019-04-23,Tottenham Hotspur,Brighton & Hove Albion
+2019-04-24,Manchester United,Manchester City
+2019-04-24,Wolverhampton Wanderers,Arsenal
+2019-04-26,Liverpool,Huddersfield Town
+2019-04-27,Tottenham Hotspur,West Ham United
+2019-04-27,Fulham,Cardiff City
+2019-04-27,Southampton,Bournemouth
+2019-04-27,Crystal Palace,Everton
+2019-04-27,Watford,Wolverhampton Wanderers
+2019-04-27,Brighton & Hove Albion,Newcastle United
+2019-04-28,Burnley,Manchester City
+2019-04-28,Manchester United,Chelsea
+2019-04-28,Leicester City,Arsenal
+2019-05-03,Everton,Burnley
+2019-05-04,Bournemouth,Tottenham Hotspur
+2019-05-04,Wolverhampton Wanderers,Fulham
+2019-05-04,West Ham United,Southampton
+2019-05-04,Cardiff City,Crystal Palace
+2019-05-04,Newcastle United,Liverpool
+2019-05-05,Chelsea,Watford
+2019-05-05,Huddersfield Town,Manchester United
+2019-05-05,Arsenal,Brighton & Hove Albion
+2019-05-06,Manchester City,Leicester City
+2019-05-12,Crystal Palace,Bournemouth
+2019-05-12,Southampton,Huddersfield Town
+2019-05-12,Burnley,Arsenal
+2019-05-12,Leicester City,Chelsea
+2019-05-12,Brighton & Hove Albion,Manchester City
+2019-05-12,Tottenham Hotspur,Everton
+2019-05-12,Liverpool,Wolverhampton Wanderers
+2019-05-12,Fulham,Newcastle United
+2019-05-12,Manchester United,Cardiff City
+2019-05-12,Watford,West Ham United
