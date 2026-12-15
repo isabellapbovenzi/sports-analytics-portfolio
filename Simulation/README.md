@@ -1,1 +1,1 @@
-# SImulation Directory Structure
+# Simulation Directory Structure
