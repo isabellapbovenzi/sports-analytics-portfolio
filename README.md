@@ -1,4 +1,4 @@
-# f26-6560-sports
+# Sports Analytics Portfolio 
 Showcasing DATA 6560, Sports Analytics, coursework. 
 
 ## Individual 
