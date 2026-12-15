@@ -3,6 +3,7 @@ Five decision-focused analyses in Python, built from work in DATA 6560, Sports A
 
 ## Individual 
 Isabella Bovenzi
+MBA, AI and Analytics, Fairfield University, expected May 2027
 
 ## Portfolio Description
 Each piece starts from a question a decision-maker in sport would ask. Each one answers that question with a recommendation, says how certain the answer is, and tests which assumptions the answer depends on.
